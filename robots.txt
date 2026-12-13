@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://southern-canada-gospel.github.io/sitemap.xml
