@@ -4,20 +4,19 @@
    and the live copy still replaces it in the background when it arrives.
    Built and maintained by From Gravel Hill Enterprises, https://fromgravelhill.ca/
    To make every visitor refresh their saved copies, raise VERSION (v1 -> v2). */
-const VERSION = "v7";
+const VERSION = "v9";
 const CACHE = "scg-" + VERSION;
 const TIMEOUT_MS = 5000; // wait before using the saved copy (5000 = 5 seconds)
 
 const PRECACHE = [
   "/", "/gospel/", "/verses/", "/videos/", "/contact/", "/privacy/",
-  "/offline.html", "/v/john-3-16/", "/v/matthew-11-28/", "/v/mark-8-36/", "/v/romans-3-23/", "/v/isaiah-53-6/",
-  "/v/ephesians-2-8-9/", "/v/hebrews-9-27/", "/v/2-corinthians-6-2/", "/v/john-8-12/", "/v/romans-10-13/",
-  "/assets/css/site.css", "/assets/js/share.js", "/assets/js/analytics.js", "/assets/js/offline.js", "/assets/js/install.js", "/assets/js/video.js",
+  "/offline.html", "/v/john-3-16/", "/v/hebrews-9-27/", "/v/matthew-11-28/", "/v/isaiah-53-6/", "/v/romans-3-23/",
+  "/v/ephesians-2-8-9/", "/v/2-corinthians-6-2/",
+  "/assets/css/site.css", "/assets/js/share.js", "/assets/js/views.js", "/assets/js/analytics.js", "/assets/js/offline.js", "/assets/js/install.js", "/assets/js/video.js",
   "/assets/icons/favicon.svg", "/assets/icons/icon-192.png", "/manifest.webmanifest",
   "/assets/img/home-900.webp", "/assets/img/gospel-900.webp", "/assets/img/verses-900.webp", "/assets/img/contact-900.webp",
-  "/assets/img/videos-900.webp", "/assets/img/niagara-falls-900.webp", "/assets/img/highway-401-900.webp", "/assets/img/bay-street-900.webp",
-  "/assets/img/bruce-peninsula-900.webp", "/assets/img/sheep-farm-900.webp", "/assets/img/algonquin-autumn-900.webp", "/assets/img/lake-ontario-twilight-900.webp",
-  "/assets/img/peace-tower-900.webp", "/assets/img/lighthouse-900.webp", "/assets/img/prairie-elevator-900.webp",
+  "/assets/img/videos-900.webp", "/assets/img/niagara-falls-900.webp", "/assets/img/lake-ontario-twilight-900.webp", "/assets/img/highway-401-900.webp",
+  "/assets/img/sheep-farm-900.webp", "/assets/img/bruce-peninsula-900.webp", "/assets/img/algonquin-autumn-900.webp", "/assets/img/peace-tower-900.webp",
   "/assets/fonts/literata-latin-opsz-normal.woff2", "/assets/fonts/literata-latin-opsz-italic.woff2",
   "/assets/fonts/barlow-semi-condensed-latin-500-normal.woff2", "/assets/fonts/barlow-semi-condensed-latin-600-normal.woff2", "/assets/fonts/barlow-semi-condensed-latin-700-normal.woff2"
 ];
