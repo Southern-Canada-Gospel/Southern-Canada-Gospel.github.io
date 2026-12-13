@@ -161,6 +161,9 @@ h3{font-size:1.45rem;font-weight:600;line-height:1.15}
 .aside{position:sticky;top:24px;align-self:start}
 @media (max-width:960px){.aside{position:static}}
 .aside h3{font-size:1.2rem;margin-bottom:12px}
+.route-bar{margin-top:clamp(40px,6vw,72px);padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line);text-align:center}
+.route-bar h3{font-size:1.2rem;margin:0 0 4px}
+.route-bar .mini-route{max-width:760px;margin:0 auto}
 .mini-route{list-style:none;display:flex;margin:0 0 28px;padding:0 34px;position:relative;height:236px}
 .mini-route::before{content:"";position:absolute;left:34px;right:34px;top:116px;height:3px;background:var(--water);opacity:.55}
 .mini-route li{flex:1;position:relative;padding:0;font:600 .86rem/1.12 var(--sign)}
@@ -266,3 +269,4 @@ dialog.install .key svg{width:16px;height:16px}
 .vid-thumb{position:relative;display:block;aspect-ratio:16/9;overflow:hidden;border-radius:4px;background:#000}
 .vid-card h3{margin:0 0 4px}
 .vid-card:hover h3{text-decoration:underline;text-decoration-thickness:2px}
+@media (min-width:700px){.mini-route li{font-size:1rem}.mini-route small{font-size:.86rem}}
