@@ -4,7 +4,7 @@ The good news of the Lord Jesus Christ for Southern Ontario and across southern 
 
 Live at https://southern-canada-gospel.github.io/
 
-Version 0.0.12
+Version 0.0.13
 
 Built and maintained by [From Gravel Hill Enterprises](https://fromgravelhill.ca/).
 

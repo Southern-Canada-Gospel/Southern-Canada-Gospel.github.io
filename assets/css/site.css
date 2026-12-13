@@ -73,6 +73,8 @@ h3{font-size:1.45rem;font-weight:600;line-height:1.15}
 /* ---------- Hero ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;color:#f4f7f6;background:#0e3a47;display:flex;align-items:flex-end;min-height:clamp(300px,48vh,480px)}
 .hero--home{min-height:min(88vh,780px)}
+.hero--home picture img{object-position:50% 85%}
+.hero .cite a{color:inherit;text-decoration-color:rgba(226,163,59,.5)}
 .hero picture,.hero picture img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2}
 .hero::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(6,24,30,.0) 25%,rgba(6,24,30,.55) 62%,rgba(6,24,30,.88) 100%)}
 .hero-in{width:100%;max-width:var(--wrap);margin:0 auto;padding:64px 24px 48px}
