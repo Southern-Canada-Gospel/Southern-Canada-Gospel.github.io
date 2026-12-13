@@ -270,3 +270,10 @@ dialog.install .key svg{width:16px;height:16px}
 .vid-card h3{margin:0 0 4px}
 .vid-card:hover h3{text-decoration:underline;text-decoration-thickness:2px}
 @media (min-width:700px){.mini-route li{font-size:1rem}.mini-route small{font-size:.86rem}}
+/* Desktop: centre the reading column (text stays left-aligned) */
+@media (min-width:961px){
+  .article-grid{grid-template-columns:minmax(0,42rem);justify-content:center}
+  .article > .wrap > .prose{margin-left:auto;margin-right:auto}
+  .page-head .wrap{max-width:40rem}
+  .section > .wrap > .lead.measure{margin-left:auto;margin-right:auto}
+}

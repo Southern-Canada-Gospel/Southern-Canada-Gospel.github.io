@@ -4,7 +4,7 @@
    and the live copy still replaces it in the background when it arrives.
    Built and maintained by From Gravel Hill Enterprises, https://fromgravelhill.ca/
    To make every visitor refresh their saved copies, raise VERSION (v1 -> v2). */
-const VERSION = "v14";
+const VERSION = "v15";
 const CACHE = "scg-" + VERSION;
 const TIMEOUT_MS = 5000; // wait before using the saved copy (5000 = 5 seconds)
 
