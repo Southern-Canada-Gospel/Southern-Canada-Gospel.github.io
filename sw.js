@@ -4,7 +4,7 @@
    and the live copy still replaces it in the background when it arrives.
    Built and maintained by From Gravel Hill Enterprises, https://fromgravelhill.ca/
    To make every visitor refresh their saved copies, raise VERSION (v1 -> v2). */
-const VERSION = "v9";
+const VERSION = "v10";
 const CACHE = "scg-" + VERSION;
 const TIMEOUT_MS = 5000; // wait before using the saved copy (5000 = 5 seconds)
 
@@ -12,7 +12,7 @@ const PRECACHE = [
   "/", "/gospel/", "/verses/", "/videos/", "/contact/", "/privacy/",
   "/offline.html", "/v/john-3-16/", "/v/hebrews-9-27/", "/v/matthew-11-28/", "/v/isaiah-53-6/", "/v/romans-3-23/",
   "/v/ephesians-2-8-9/", "/v/2-corinthians-6-2/",
-  "/assets/css/site.css", "/assets/js/share.js", "/assets/js/views.js", "/assets/js/analytics.js", "/assets/js/offline.js", "/assets/js/install.js", "/assets/js/video.js",
+  "/assets/css/site.css", "/assets/js/share.js", "/assets/js/analytics.js", "/assets/js/offline.js", "/assets/js/install.js", "/assets/js/video.js",
   "/assets/icons/favicon.svg", "/assets/icons/icon-192.png", "/manifest.webmanifest",
   "/assets/img/home-900.webp", "/assets/img/gospel-900.webp", "/assets/img/verses-900.webp", "/assets/img/contact-900.webp",
   "/assets/img/videos-900.webp", "/assets/img/niagara-falls-900.webp", "/assets/img/lake-ontario-twilight-900.webp", "/assets/img/highway-401-900.webp",
