@@ -275,5 +275,6 @@ dialog.install .key svg{width:16px;height:16px}
   .article-grid{grid-template-columns:minmax(0,42rem);justify-content:center}
   .article > .wrap > .prose{margin-left:auto;margin-right:auto}
   .page-head .wrap{max-width:40rem}
-  .section > .wrap > .lead.measure{margin-left:auto;margin-right:auto}
+  .section > .wrap > .lead.measure{margin-left:auto;margin-right:auto;max-width:52rem}
+  .route{max-width:52rem;margin-left:auto;margin-right:auto}
 }
